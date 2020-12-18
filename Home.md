@@ -6,6 +6,19 @@ I do not intend for this language to be used for anything "professional".
 It is purely for me to learn and experiment with compiler architecture.
 To that end, I believe I have made a considerable amount of progress towards a "real" and "professional" programming language.
 
+## Getting Started
+Currently, the Onyx compiler is only supported on Linux. This is due to no reason other than me running solely Linux and not having access to a Windows or MacOS system. I suspect it would work on the Windows Subsystem for Linux, but I have not tested that. If would gladly accept a pull request adding compilation support to other platforms.
+
+First, get the Onyx source code from either the [Releases](https://github.com/brendanfh/onyx/releases) page, or cloning the latest master branch using:
+```
+$ git clone https://github.com/brendanfh/onyx.git
+```
+
+Then compile and intall everything using:
+```
+$ mkdir -p build && sudo make clean install
+```
+
 ## High-level language features
 ### Intuitive symbol resolution
 Symbols in the global scope are always resolvable, even if the definition for a symbol comes after its use.
