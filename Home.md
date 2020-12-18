@@ -14,7 +14,7 @@ First, get the Onyx source code from either the [Releases](https://github.com/br
 $ git clone https://github.com/brendanfh/onyx.git
 ```
 
-Then compile and intall everything using:
+Then compile and install everything. You may also need to create the `build` folder.
 ```
 $ mkdir -p build && sudo make clean install
 ```
