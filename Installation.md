@@ -1,0 +1,1 @@
+This page is still a work in progress. When version 0.0.6 is released, precompiled binaries will be available on the release page.
